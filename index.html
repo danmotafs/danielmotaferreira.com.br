@@ -224,6 +224,8 @@ figure.video-card{margin:0}
 .route-diagram li:last-child{color:#a3e635}
 .project-featured .open-note{font-size:15px;line-height:1.6;margin-top:16px}
 .project-featured .open-note strong{color:#a3e635;font-weight:600}
+.project-featured .quick-start{display:flex;gap:14px;align-items:flex-start;background:rgba(132,204,22,.10);border:1px solid rgba(132,204,22,.35);border-radius:12px;padding:16px 18px;margin-top:20px;color:#e6f5d8;font-size:15.5px;line-height:1.6}
+.project-featured .quick-start::before{content:"1";font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:500;color:#1a2e05;background:#84cc16;border-radius:999px;width:28px;height:28px;flex:none;display:grid;place-items:center;margin-top:1px}
 .project-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .project-actions .btn-download::after{content:"↓";font-weight:700}
 .project-actions .btn-repo::after{content:"↗";font-weight:700}
@@ -491,6 +493,7 @@ footer a{color:var(--muted);padding:6px 0;display:inline-block}
             <h3>RUAI — Rational Use of Artificial Intelligence</h3>
             <p>A governance framework I created to route each task to the most economical AI, model and mode capable of doing it well — with a ready prompt, expected quota cost, acceptance criteria and human approval before anything external, costly or irreversible. Less waste. More traceability. Human decision stays in charge.</p>
             <p class="open-note"><strong>Free and open</strong> for individuals and companies — CC BY 4.0 for the documents, MIT for the templates. Guides in English and Portuguese explain how to use it, what to download and which accounts to create.</p>
+            <p class="quick-start">Start in 1 minute: download the ZIP, attach it to a chat with the AI you already use, and paste the ready-made prompt from the README.</p>
             <div class="project-actions">
               <a class="btn btn-primary btn-download" href="https://github.com/danmotafs/ruai-dge/releases/download/v1.0.0/ruai-dge-v1.0.0.zip">Download RUAI/DGE v1.0.0 (ZIP)</a>
               <a class="btn btn-ghost btn-repo" href="https://github.com/danmotafs/ruai-dge" target="_blank" rel="noopener">View on GitHub</a>
@@ -836,6 +839,7 @@ if (heroEmail) {
     "RUAI — Rational Use of Artificial Intelligence": "URIA — Uso Racional de Inteligência Artificial",
     "A governance framework I created to route each task to the most economical AI, model and mode capable of doing it well — with a ready prompt, expected quota cost, acceptance criteria and human approval before anything external, costly or irreversible. Less waste. More traceability. Human decision stays in charge.": "Framework de governança que criei para rotear cada tarefa à IA, ao modelo e ao modo mais econômicos capazes de executá-la bem — com prompt pronto, custo de cota esperado, critério de aceite e aprovação humana antes de qualquer ação externa, custosa ou irreversível. Menos desperdício. Mais rastreabilidade. A decisão humana continua no comando.",
     "<strong>Free and open</strong> for individuals and companies — CC BY 4.0 for the documents, MIT for the templates. Guides in English and Portuguese explain how to use it, what to download and which accounts to create.": "<strong>Gratuito e aberto</strong> para pessoas e empresas — CC BY 4.0 nos documentos, MIT nos templates. Guias em português e inglês explicam como usar, o que baixar e que contas criar.",
+    "Start in 1 minute: download the ZIP, attach it to a chat with the AI you already use, and paste the ready-made prompt from the README.": "Comece em 1 minuto: baixe o ZIP, anexe numa conversa da IA que você já usa e cole o prompt pronto do README.",
     "Download RUAI/DGE v1.0.0 (ZIP)": "Baixar o URIA/DGE v1.0.0 (ZIP)",
     "View on GitHub": "Ver no GitHub",
     "Task": "Tarefa",
