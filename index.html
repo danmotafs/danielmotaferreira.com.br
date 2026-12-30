@@ -345,7 +345,6 @@ footer a{color:var(--muted);padding:6px 0;display:inline-block}
     <a class="link" href="#credentials">Credentials</a>
     <a class="link" href="#method">Method</a>
     <a class="link" href="#faq">FAQ</a>
-    <a class="link" href="blog/" id="blogNav">Blog</a>
     <a class="link" href="#contact">Contact</a>
     <div class="lang-toggle" role="group" aria-label="Language / Idioma"><button type="button" data-lang-btn="en" aria-pressed="true">EN</button><button type="button" data-lang-btn="pt" aria-pressed="false">PT-BR</button></div>
   </div>
@@ -562,7 +561,7 @@ footer a{color:var(--muted);padding:6px 0;display:inline-block}
       <div class="section-head">
         <p class="kicker">Education &amp; certifications</p>
         <h2 id="credentials-h">Credentials</h2>
-        <p>A healthcare foundation — pharmacy — extended into data, AI and machine learning.</p>
+        <p>A healthcare operations foundation, extended into data, AI and machine learning.</p>
       </div>
       <div class="split">
         <div>
@@ -881,7 +880,7 @@ if (heroEmail) {
     "Gamification": "Gamificação",
     "Public exams": "Concursos públicos",
     "Education &amp; certifications": "Formação e certificações",
-    "A healthcare foundation — pharmacy — extended into data, AI and machine learning.": "Uma base em saúde — farmácia — estendida para dados, IA e machine learning.",
+    "A healthcare operations foundation, extended into data, AI and machine learning.": "Uma base em operação de saúde, estendida para dados, IA e machine learning.",
     "Microsoft Foundry for Medical Imaging &amp; Multimodal Data": "Microsoft Foundry para Imagens Médicas e Dados Multimodais",
     "Microsoft · Professional Certificate": "Microsoft · Certificado Profissional",
     "DeepLearning.AI · Specialization": "DeepLearning.AI · Especialização",
@@ -982,14 +981,11 @@ if (heroEmail) {
     buttons.forEach(function (b) {
       b.setAttribute("aria-pressed", b.getAttribute("data-lang-btn") === lang ? "true" : "false");
     });
-    var blogNav = document.getElementById("blogNav");
-    if (blogNav) blogNav.href = lang === "pt" ? "blog/?lang=pt" : "blog/";
     if (window.__refreshVideoToggles) window.__refreshVideoToggles();
   }
   buttons.forEach(function (b) {
     b.addEventListener("click", function () { setLang(b.getAttribute("data-lang-btn")); });
   });
-  if (new URLSearchParams(window.location.search).get("lang") === "pt") setLang("pt");
 })();
 </script>
 </body>
